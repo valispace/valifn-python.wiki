@@ -1,0 +1,1 @@
+Copyright &copy; 2015-present, [Valispace GmbH](https://www.valispace.com/about-us/)
