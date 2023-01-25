@@ -2,6 +2,10 @@
 
 * [[Usage|Usage]]
 * [[Templates|Templates]]
-* [[Troubleshooting|Troubleshooting]]
+  * [[Children Suspect Warning|Templates#children-suspect-warning]]
+  * [[New Task|Templates#new-task]]
+  * [[Requirement Stats|Templates#requirement-stats]]
+  * [[Specification Generation|Templates#specification-generation]]
+* [[Troubleshooting|test-dashboard]]
 * [[FAQ|FAQ]]
 * [[Glossary|Glossary]]
