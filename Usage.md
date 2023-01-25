@@ -17,7 +17,6 @@ You can use this image _as is_ or you can add your own requirements, before usin
     valispace==0.1.16 # Valispace Python API
 
     # Basic scientifical packages (mandatory)
-    oct2py==5.3.0 # Python to GNU Octave bridge
     pint==0.18 # Physical quantities module
     scipy==1.7.3 # Fundamental algorithms for scientific computing in Python
 
