@@ -6,6 +6,6 @@
   * [[New Task|Templates#new-task]]
   * [[Requirement Stats|Templates#requirement-stats]]
   * [[Specification Generation|Templates#specification-generation]]
-* [[Troubleshooting|test-dashboard]]
+* [[Troubleshooting|Troubleshooting]]
 * [[FAQ|FAQ]]
 * [[Glossary|Glossary]]
