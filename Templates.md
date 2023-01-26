@@ -11,4 +11,6 @@
 
 ## Specification Generation
 
+* Takes a Word file as a Template, from a given deployment, and returns as an output generated files, as many as there are specifications, placed in the deployment's Files Management. (see: https://docs.valispace.com/vhd/specification-export-based-on-microsoft-word-templ)
+
 ## Test Dashboard
