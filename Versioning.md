@@ -4,6 +4,11 @@ In short, we name our versions as `major.minor.patch(-(alpha|release-candidate)-
 
 ---
 
+## Develop
+
+New alpha releases are triggered by merging branch `develop` to branch `staging`.
+
+
 ## Release Candidate
 
 New release candidates are triggered by pushing to branch `staging`.
