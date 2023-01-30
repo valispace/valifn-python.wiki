@@ -17,7 +17,7 @@ You can use this image _as is_ or you can add your own requirements, before usin
     valispace==0.1.16 # Valispace Python API
 
     # Basic scientifical packages (mandatory)
-    pint==0.18 # Physical quantities module
+    git+https://git@github.com/valispace/pint.git@0.21.dev0+valispace#egg=pint # Physical quantities module (Valispace version)
     scipy==1.7.3 # Fundamental algorithms for scientific computing in Python
 
     # Add your packages here (optional)
