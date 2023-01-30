@@ -2,6 +2,7 @@
 
 In short, we name our versions as `major.minor.patch(-(alpha|release-candidate)+(epoch))?`.
 
+---
 
 ## Release Candidate
 
