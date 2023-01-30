@@ -2,6 +2,7 @@
 
 * [[Setup|Setup]]
 * [[Usage|Usage]]
+* [[Versioning|Versioning]]
 * [[Templates|Templates]]
   * [[Children Suspect Warning|Templates#children-suspect-warning]]
   * [[New Task|Templates#new-task]]
