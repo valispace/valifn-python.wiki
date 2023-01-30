@@ -2,15 +2,7 @@
 
 ---
 
-You can use this image _as is_ or you can add your own requirements, before using it in the Valispace Scripting Module.
-
-1. Clone this repository:
-
-    ```bash
-    git clone https://github.com/valispace/valifn-python.git
-    ```
-
-2. If necessary, add your required packages to `requirements.txt`:
+1. You can use this image _as is_ or you can add your own required packages to `requirements.txt`, before using it in the Valispace Scripting Module.
 
     ```
     # Valispace packages (mandatory)
@@ -24,25 +16,25 @@ You can use this image _as is_ or you can add your own requirements, before usin
     # super_cool_package==1.2.3 (example)
     ```
 
-3. Build the Docker image with tag `valispace/valifn-python:latest`:
+2. Build the Docker image with tag `valispace/valifn-python:latest`:
 
     ```bash
     docker build --compress --tag valispace/valifn-python:latest .
     ```
-    **NOTE**: If you build the image on your deployment server, you can ignore steps 4, 5 and 6.
+    **NOTE**: If you build the image on your deployment server, you can ignore steps 3, 4 and 5.
 
-4. Save the Docker image to a file:
+3. Save the Docker image to a file:
 
     ```bash
     docker save valispace/valifn-python:latest | gzip > valifn-python-docker.tar.gz
     ```
 
-5. Copy the tarball `valifn-python-docker.tar.gz` to your destination
+4. Copy the tarball `valifn-python-docker.tar.gz` to your destination
 
-6. Load the image to your Docker instance:
+5. Load the image to your Docker instance:
 
     ```bash
     docker load --input valifn-python-docker.tar.gz
     ```
 
-7. That's it! You have now replaced the Valispace Python Image to match your needs on your deployment! No restart is needed!
+6. That's it! You have now replaced the Valispace Python Image to match your needs on your deployment! No restart is needed!
