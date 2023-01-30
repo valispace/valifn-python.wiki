@@ -1,5 +1,6 @@
 # Table of Contents
 
+* [[Setup|Setup]]
 * [[Usage|Usage]]
 * [[Templates|Templates]]
   * [[Children Suspect Warning|Templates#children-suspect-warning]]
