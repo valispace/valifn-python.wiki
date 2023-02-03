@@ -1,5 +1,9 @@
 ## Children Suspect Warning
 
+* Checks whether requirement that triggered pre-set automation has children
+* If it has children it posts a discussion in each child requirement indicating that the parent has been updated. 
+* The discussion includes the identity of the user who edited the requirement, thus triggering the automation.
+
 ## New Task
 
 * Posts a new task assigned to the user who triggered it.
