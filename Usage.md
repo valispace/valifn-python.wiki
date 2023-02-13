@@ -2,7 +2,7 @@
 
 ---
 
-1. You can use this image _as is_ or you can add your own required packages to `requirements.txt`, before using it in the Valispace Scripting Module.
+1. You can use this image _as is_ or you can add your own required packages to `requirements.txt`, before using it in the [Valispace Scripting Module](https://github.com/valispace/valifn).
 
     ```
     # Valispace packages (mandatory)
@@ -37,4 +37,4 @@
     docker load --input valifn-python-docker.tar.gz
     ```
 
-6. That's it! You have now replaced the Valispace Python Image to match your needs on your deployment! No restart is needed!
+6. That's it! You have now replaced the [Valispace Python Image](https://github.com/valispace/valifn-python) to match your needs on your deployment! No restart is needed!
