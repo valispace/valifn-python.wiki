@@ -1,1 +1,1 @@
-valifn = Valispace Scripting Module
+valifn = [Valispace Scripting Module](https://github.com/valispace/valifn-python/wiki/Usage/_edit)
