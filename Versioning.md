@@ -1,12 +1,10 @@
-[Valispace](https://github.com/valispace) follows the Semantic Versioning Specification (SemVer) defined at [Semantic Versioning.org](https://semver.org/), adapted for our own context.
-
-In short, we name our versions as `major.minor.patch(-(alpha|release-candidate)-<epoch>)?`.
+We name our versions as `major.minor.patch(-(alpha|release-candidate)-<epoch>)?`, which follows the [Semantic Versioning Specification (SemVer)](https://semver.org/), but adapted for our own context.
 
 ---
 
 ## Develop
 
-New alpha releases are triggered by merging branch `develop` to branch `staging`.
+New develop releases are triggered by merging branch `develop` to branch `staging`.
 
 
 ## Release Candidate
